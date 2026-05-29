@@ -5,99 +5,113 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Projects — Tanush Pusuluri</title>
   <link rel="stylesheet" href="style.css" />
-  <style>
-    .coming-soon-box {
-      background: var(--white);
-      border-radius: 8px;
-      padding: 4rem 2rem;
-      text-align: center;
-      box-shadow: 0 1px 4px rgba(0,0,0,0.08);
-      border-top: 4px solid var(--highlight);
-    }
-
-    .coming-soon-box .icon {
-      font-size: 3.5rem;
-      margin-bottom: 1rem;
-    }
-
-    .coming-soon-box h2 {
-      font-size: 1.6rem;
-      color: var(--navy);
-      margin-bottom: 0.75rem;
-    }
-
-    .coming-soon-box p {
-      color: var(--text-sub);
-      font-size: 1rem;
-      max-width: 480px;
-      margin: 0 auto;
-      line-height: 1.7;
-    }
-
-    .project-placeholder {
-      background: var(--gray-100);
-      border: 2px dashed var(--gray-300);
-      border-radius: 8px;
-      padding: 2rem;
-      text-align: center;
-      color: var(--gray-500);
-      font-size: 0.95rem;
-      margin-bottom: 1.25rem;
-    }
-  </style>
 </head>
 <body>
 
-  <!-- ===== NAVIGATION ===== -->
+  <!-- NAV -->
   <header>
     <nav>
-      <a class="nav-brand" href="index.html">Tanush Pusuluri</a>
+      <a class="nav-brand" href="index.html">T. Pusuluri</a>
       <ul class="nav-links">
-        <li><a href="index.html">About Me</a></li>
+        <li><a href="index.html">About</a></li>
         <li><a href="resume.html">Resume</a></li>
         <li><a href="projects.html" class="active">Projects</a></li>
       </ul>
     </nav>
   </header>
 
-  <!-- ===== PAGE HEADER ===== -->
-  <div class="page-header">
-    <h1>Projects</h1>
-    <p>Featured work and course projects</p>
+  <!-- TOP TICKER -->
+  <div class="ticker">
+    <div class="ticker-track">
+      <span>Tanush Pusuluri<span class="ticker-sep">✦</span>CS Student<span class="ticker-sep">✦</span>Memora Founder<span class="ticker-sep">✦</span>Emerald High School<span class="ticker-sep">✦</span>Dublin, CA<span class="ticker-sep">✦</span>Cybersecurity<span class="ticker-sep">✦</span>AI &amp; Machine Learning<span class="ticker-sep">✦</span>App Developer<span class="ticker-sep">✦</span></span>
+      <span>Tanush Pusuluri<span class="ticker-sep">✦</span>CS Student<span class="ticker-sep">✦</span>Memora Founder<span class="ticker-sep">✦</span>Emerald High School<span class="ticker-sep">✦</span>Dublin, CA<span class="ticker-sep">✦</span>Cybersecurity<span class="ticker-sep">✦</span>AI &amp; Machine Learning<span class="ticker-sep">✦</span>App Developer<span class="ticker-sep">✦</span></span>
+    </div>
   </div>
 
-  <!-- ===== MAIN CONTENT ===== -->
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="page-header-inner">
+      <h1>Projects</h1>
+      <p>Featured work and active builds · Tanush Pusuluri</p>
+    </div>
+  </div>
+
+  <!-- MAIN -->
   <main>
 
-    <div class="coming-soon-box">
-      <div class="icon">🚧</div>
-      <h2>Projects Coming Soon</h2>
-      <p>
-        This section is currently being built out. Check back soon to see featured
-        projects from Tanush's computer science coursework and personal work.
+    <!-- Featured: Memora -->
+    <div class="section-title reveal">
+      <span>— 001 &nbsp; Featured Project</span>
+      <span class="section-num"><span class="checker"></span></span>
+    </div>
+
+    <div class="project-card featured reveal">
+      <span class="project-tag">Live &amp; Deployed · Web Application</span>
+      <h3>Memora</h3>
+      <p style="margin-bottom:1rem;">
+        Memora is a study web application founded and built entirely independently,
+        covering everything from concept and design through to development and deployment.
+        Actively used by students at Fallon Middle School in Dublin, CA, deployed as part
+        of the AI Club tutoring outreach program.
       </p>
+      <p style="font-family:'Space Mono',monospace;font-size:0.6rem;letter-spacing:2px;text-transform:uppercase;color:var(--cream-dim);margin-bottom:1.25rem;">
+        Role: App Development Lead &amp; Founder &nbsp;·&nbsp; Deployed: Fallon Middle School, Dublin CA
+      </p>
+      <div class="skills-grid">
+        <span class="skill-tag">Web Development</span>
+        <span class="skill-tag">Full Stack</span>
+        <span class="skill-tag">Product Design</span>
+        <span class="skill-tag">Deployment</span>
+      </div>
     </div>
 
-    <br />
-
-    <h2 class="section-title">Project Slots</h2>
-
-    <div class="project-placeholder">
-      <strong>Project 1</strong> — To be added
+    <!-- Project 2: HeartWall -->
+    <div class="section-title reveal">
+      <span>— 002 &nbsp; Project</span>
+      <span class="section-num"><span class="checker"></span></span>
     </div>
 
-    <div class="project-placeholder">
-      <strong>Project 2</strong> — To be added
+    <div class="project-card featured reveal">
+      <span class="project-tag">Hackathon · Emerald High School AI Collective</span>
+      <h3>HeartWall AI Advice</h3>
+      <p style="margin-bottom:1rem;">
+        Built at Emerald High School's first-ever hackathon, hosted by the AI Collective,
+        as part of a team of four. HeartWall AI Advice is an AI-powered platform that
+        provides relationship and depression advice for teens. Strengthened peer programming
+        and OOP skills throughout development, and sharpened prompt engineering techniques
+        to deliver a working product within the allotted time.
+      </p>
+      <p style="font-family:'Space Mono',monospace;font-size:0.6rem;letter-spacing:2px;text-transform:uppercase;color:var(--cream-dim);margin-bottom:1.25rem;">
+        Role: Developer &nbsp;·&nbsp; Team of 4 &nbsp;·&nbsp; Emerald High School Hackathon
+      </p>
+      <div class="skills-grid">
+        <span class="skill-tag">AI</span>
+        <span class="skill-tag">Prompt Engineering</span>
+        <span class="skill-tag">OOP</span>
+        <span class="skill-tag">Peer Programming</span>
+        <span class="skill-tag">Python</span>
+      </div>
     </div>
 
   </main>
 
-  <!-- ===== FOOTER ===== -->
+  <!-- FOOTER -->
   <footer>
-    <p>&copy; 2026 Tanush Pusuluri &nbsp;|&nbsp; Dublin, CA &nbsp;|&nbsp;
-      <a href="mailto:tanushpusuluri@gmail.com" style="color: var(--highlight);">tanushpusuluri@gmail.com</a>
-    </p>
+    <div class="footer-inner">
+      <p>&copy; 2026 Tanush Pusuluri · Dublin, CA</p>
+      <p><a href="mailto:tanushpusuluri@gmail.com">tanushpusuluri@gmail.com</a></p>
+    </div>
   </footer>
+
+  <script>
+    const observer = new IntersectionObserver(
+      entries => entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+      }),
+      { threshold: 0.05, rootMargin: '0px 0px -30px 0px' }
+    );
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
 
 </body>
 </html>

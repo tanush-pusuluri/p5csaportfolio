@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memora — Tanush Pusuluri</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header>
+    <nav>
+      <a class="nav-brand" href="index.html">T. Pusuluri</a>
+      <ul class="nav-links">
+        <li><a href="index.html">About</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="memora.html" class="active">Memora</a></li>
+        <li><a href="heartwall.html">HeartWall</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- TOP TICKER -->
+  <div class="ticker">
+    <div class="ticker-track">
+      <span>Memora<span class="ticker-sep">✦</span>Study Web App<span class="ticker-sep">✦</span>App Development Lead &amp; Founder<span class="ticker-sep">✦</span>Deployed at Fallon Middle School<span class="ticker-sep">✦</span>Dublin, CA<span class="ticker-sep">✦</span>Flashcards<span class="ticker-sep">✦</span>Practice Quiz<span class="ticker-sep">✦</span>Brain Dump<span class="ticker-sep">✦</span></span>
+      <span>Memora<span class="ticker-sep">✦</span>Study Web App<span class="ticker-sep">✦</span>App Development Lead &amp; Founder<span class="ticker-sep">✦</span>Deployed at Fallon Middle School<span class="ticker-sep">✦</span>Dublin, CA<span class="ticker-sep">✦</span>Flashcards<span class="ticker-sep">✦</span>Practice Quiz<span class="ticker-sep">✦</span>Brain Dump<span class="ticker-sep">✦</span></span>
+    </div>
+  </div>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="page-header-inner">
+      <h1>Memora</h1>
+      <p>Study Web App · App Development Lead &amp; Founder · Deployed at Fallon Middle School</p>
+    </div>
+  </div>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- Screenshot -->
+    <div class="section-title reveal">
+      <span>— 001 &nbsp; Preview</span>
+      <span class="section-num"><span class="checker"></span></span>
+    </div>
+
+    <div class="project-screenshot reveal">
+      <img src="memora.png" alt="Memora app screenshot" />
+    </div>
+
+    <!-- Detail grid -->
+    <div class="section-title reveal">
+      <span>— 002 &nbsp; About the Project</span>
+      <span class="section-num"><span class="checker"></span></span>
+    </div>
+
+    <div class="project-detail-grid reveal">
+      <div class="project-meta-col">
+        <div class="meta-block">
+          <p class="meta-label">Date</p>
+          <p class="meta-value">March 2025 – May 2025</p>
+        </div>
+        <div class="meta-block">
+          <p class="meta-label">Status</p>
+          <p class="meta-value">Live &amp; Deployed</p>
+        </div>
+        <div class="meta-block">
+          <p class="meta-label">Role</p>
+          <p class="meta-value">App Development Lead &amp; Founder</p>
+        </div>
+        <div class="meta-block">
+          <p class="meta-label">Team</p>
+          <p class="meta-value">Solo</p>
+        </div>
+        <div class="meta-block">
+          <p class="meta-label">Deployed At</p>
+          <p class="meta-value">Fallon Middle School<br>Dublin, CA</p>
+        </div>
+        <div class="meta-block">
+          <p class="meta-label">Stack</p>
+          <div class="skills-grid" style="margin-top:0.5rem;">
+            <span class="skill-tag">Web Dev</span>
+            <span class="skill-tag">Full Stack</span>
+            <span class="skill-tag">Product Design</span>
+            <span class="skill-tag">Deployment</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-content-col">
+        <h2>Overview</h2>
+        <p>
+          Memora is a study web application built and deployed entirely independently,
+          from concept through to production. The app gives students a structured way
+          to study any topic using three distinct modes: Flashcards, Practice Quiz, and
+          Brain Dump.
+        </p>
+        <p>
+          Deployed at Fallon Middle School in Dublin, CA as part of the Emerald High
+          AI Club tutoring outreach program, where it is actively used by students.
+          Every part of the product was handled solo including design, development,
+          and deployment.
+        </p>
+        <h2 style="margin-top:1.5rem;">Study Modes</h2>
+        <p>
+          <strong style="color:var(--cream);">Flashcards</strong> — Test on key Q&amp;A pairs. Think first, then reveal the answer.<br><br>
+          <strong style="color:var(--cream);">Practice Quiz</strong> — Answer multiple choice questions on the topic, then see a score.<br><br>
+          <strong style="color:var(--cream);">Brain Dump</strong> — Read each explanation, put it in your own words, then write it again from memory.
+        </p>
+        <h2 style="margin-top:1.5rem;">What Was Learned</h2>
+        <p>
+          Taking a project from a blank page to a live deployed product taught the full
+          development lifecycle in a hands-on way. Gained real experience in product
+          design decisions, building for an actual user base rather than a classroom
+          assignment, and the challenges of deployment. Working within the AI Club
+          outreach context also reinforced how to build software that serves a specific
+          community need.
+        </p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <p>&copy; 2026 Tanush Pusuluri · Dublin, CA</p>
+      <p><a href="mailto:tanushpusuluri@gmail.com">tanushpusuluri@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver(
+      entries => entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+      }),
+      { threshold: 0.05, rootMargin: '0px 0px -30px 0px' }
+    );
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
